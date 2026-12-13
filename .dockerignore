@@ -1,0 +1,5 @@
+data/
+figures/
+results/
+*.ipynb
+__pycache__/
